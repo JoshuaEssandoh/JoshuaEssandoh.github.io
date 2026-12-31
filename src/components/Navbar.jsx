@@ -101,7 +101,7 @@ export function Navbar() {
                 ? "text-primary rotate-90"
                 : "text-foreground rotate-0",
             )}
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            onClick={() => setIsMenuOpen((prev) => !prev)}
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={isMenuOpen}
             aria-controls="mobile-menu"
