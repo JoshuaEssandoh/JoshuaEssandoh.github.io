@@ -1,4 +1,3 @@
-import { ThemeToggle } from "@/components/ThemeToggle"
 import { Background } from "@/components/Background"
 import { Navbar } from "@/components/Navbar"
 
@@ -23,9 +22,10 @@ export function Home() {
       onPointerCancel={hideGlow}
       className="relative isolate min-h-screen overflow-x-hidden bg-background text-foreground"
     >
-      <ThemeToggle />
       <Background />
       <Navbar />
+      
+      <main className="h-[200vh]"></main>
     </div>
   )
 }

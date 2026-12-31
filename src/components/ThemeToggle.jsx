@@ -18,7 +18,7 @@ export function ThemeToggle() {
     <button
       aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
       onClick={toggleTheme}
-      className={cn("fixed right-5 top-5 z-50 cursor-pointer rounded-full p-3 hover:bg-primary/10",
+      className={cn("cursor-pointer rounded-full p-2 hover:bg-primary/10 transition-colors",
         isDarkMode ? "text-yellow-300" : "text-blue-800")}
     >
       {isDarkMode ? <Sun /> : <Moon />}
