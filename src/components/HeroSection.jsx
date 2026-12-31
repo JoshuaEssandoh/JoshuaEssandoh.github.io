@@ -9,11 +9,11 @@ export function HeroSection() {
     >
       <div className="container max-w-4xl mx-auto text-center">
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight">
-          <span className="inline-block motion-safe:animate-fade-in">
+          <span className="motion-safe:animate-fade-in">
             Hi, I'm{" "}
           </span>
 
-          <span className="inline-block text-primary motion-safe:animate-fade-in-delay-1 text-glow">
+          <span className="text-primary motion-safe:animate-fade-in-delay-1 text-glow">
             Joshua{" "}
           </span>
 
