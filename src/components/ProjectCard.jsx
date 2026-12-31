@@ -46,8 +46,7 @@ export function ProjectCard({ project }) {
 
   <h3
     className="text-xl font-semibold mb-3
-    group-hover
-    :text-primary transition-colors"
+    group-hover:text-primary transition-colors"
   >
     {project.title}
   </h3>
