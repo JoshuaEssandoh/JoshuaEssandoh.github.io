@@ -1,5 +1,6 @@
 import { ThemeToggle } from "@/components/ThemeToggle"
 import { Background } from "@/components/Background"
+import { Navbar } from "@/components/Navbar"
 
 export function Home() {
   function moveGlow(event) {
@@ -24,7 +25,7 @@ export function Home() {
     >
       <ThemeToggle />
       <Background />
-      {/* Navbar */}
+      <Navbar />
     </div>
   )
 }
