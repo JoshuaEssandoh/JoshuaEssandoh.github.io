@@ -2,6 +2,8 @@ import { Background } from "@/components/Background"
 import { Navbar } from "@/components/Navbar"
 import { HeroSection } from "@/components/HeroSection"
 import { AboutSection } from "@/components/AboutSection"
+import { SkillsSection } from "@/components/SkillsSection"
+import { ExperienceSection } from "@/components/ExperienceSection"
 
 export function Home() {
   function moveGlow(event) {
@@ -30,6 +32,8 @@ export function Home() {
       <main>
         <HeroSection />
         <AboutSection />
+        <SkillsSection />
+        <ExperienceSection />
       </main>
     </div>
   )
