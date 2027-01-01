@@ -119,18 +119,21 @@ const projects = [
   {
     "id": 24,
     "title": "Interrupt-Driven MSP432 Task Suite",
+    "githubUrl": "https://github.com/JoshuaEssandoh/ECE2564-Project3",
     "description": "Built six hardware tasks in C, including a millisecond stopwatch and an RGB mixer. Used interrupts to let the processor sleep between events and adjusted the timer settings to stabilize joystick readings.",
     "tags": ["ECE 2564", "C", "MSP432", "PWM"]
   },
   {
     "id": 25,
     "title": "Bricks Breaker Embedded Arcade Game",
+    "githubUrl": "https://github.com/JoshuaEssandoh/ECE2564-Project2",
     "description": "Built a six-screen arcade game for a 128×128 LCD. Implemented ball movement, brick collisions and scoring, and added button navigation when one joystick axis stopped responding.",
     "tags": ["ECE 2564", "C", "MSP432", "ADC", "SPI"]
   },
   {
     "id": 26,
     "title": "MSP432 Minesweeper Prototype",
+    "githubUrl": "https://github.com/JoshuaEssandoh/ECE2564-Project1",
     "description": "Used C structs and enums to track flags, count neighboring mines and reveal empty regions with recursive flood fill. Displayed the board on a BoosterPack LCD and investigated issues with serial input and mine placement.",
     "tags": ["ECE 2564", "C", "UART", "SPI"]
   },
