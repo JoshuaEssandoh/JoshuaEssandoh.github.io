@@ -1,23 +1,8 @@
 import { Code, Palette, Lightbulb } from "lucide-react";
 const highlights = [
-  {
-    icon: Code,
-    title: "Web Development",
-    description:
-      "Building responsive websites using React, JavaScript, and Tailwind CSS.",
-  },
-  {
-    icon: Palette,
-    title: "UI/UX Design",
-    description:
-      "Exploring layouts, typography, and accessible interface design.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Problem Solving",
-    description:
-      "Breaking complex problems into smaller, manageable solutions.",
-  },
+  { icon: Code, title: "Software engineering", description: "At Boeing, I containerized internal applications and tested tools in a custom emulator." },
+  { icon: Palette, title: "Accessible design", description: "My team won first place at VTHacks 13 with a voice-powered reading assistant for visually impaired readers." },
+  { icon: Lightbulb, title: "Applied research", description: "I’ve studied wireless signals, built an oyster detector and interviewed educators who teach in hospitals." },
 ];
 
 export function AboutSection() {
@@ -31,21 +16,18 @@ export function AboutSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           {/* Left column */}
           <div className="space-y-6 text-left">
-            <h3 className="text-2xl font-semibold">A Little About Me</h3>
+            <h3 className="text-2xl font-semibold">Get to Know Me</h3>
 
             <p className="text-foreground/75 leading-relaxed">
-              I'm Joshua, a developer who enjoys turning ideas into functional
-              and engaging digital experiences.
+              I’m a computer science student at Virginia Tech in Blacksburg, Virginia, expecting to graduate in December 2027. I’m interested in how people use AI in their everyday work.
             </p>
 
             <p className="text-foreground/75 leading-relaxed">
-              I'm currently expanding my knowledge of React, JavaScript, and
-              modern web development through hands-on projects.
+              At Salisbury University, I took a computer vision model from training to a web app where researchers could upload video and review annotated frames.
             </p>
 
             <p className="text-foreground/75 leading-relaxed">
-              I enjoy exploring new technologies, solving problems, and finding
-              ways to improve my skills.
+              Outside the lab, I’ve managed a $16,000 chapter budget and organized leadership programs through the National Society of Black Engineers.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <a href="#contact" className="cosmic-button">

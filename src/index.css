@@ -12,6 +12,12 @@
 }
 
 @theme {
+  --animate-meteor: meteor 6s linear infinite;
+  @keyframes meteor {
+    0% { transform: rotate(-35deg); opacity: 0; }
+    4% { opacity: 1; }
+    25%, 100% { transform: rotate(-35deg) translateX(-90vmax); opacity: 0; }
+  }
   --animate-float: float 6s ease-in-out infinite;
   --animate-pulse-subtle: pulse-subtle 4s ease-in-out infinite;
   --animate-fade-in: fade-in .7s ease-out both;
@@ -34,6 +40,7 @@
 
 @layer base {
   :root {
+    --starlight: #aca5dc;
     --background: 210 40% 98%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
@@ -42,6 +49,7 @@
     --border: 214 32% 91%;
   }
   .dark {
+    --starlight: white;
     --background: 222 47% 4%;
     --foreground: 213 31% 91%;
     --card: 222 47% 8%;
@@ -94,3 +102,21 @@
 @media (prefers-reduced-motion: reduce) {
   .cursor-glow { display: none; }
 }
+
+@utility star {
+  @apply absolute aspect-square rounded-full animate-pulse-subtle;
+  background: var(--starlight);
+  box-shadow: 0 0 7px var(--starlight);
+}
+@utility meteor {
+  @apply absolute h-px w-28 animate-meteor opacity-0;
+  background: linear-gradient(to right, var(--starlight), transparent);
+  filter: drop-shadow(0 0 4px var(--starlight));
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .star, .meteor { animation: none; }
+}
+
+.star, .meteor { z-index: -1; }
+@media (prefers-reduced-motion: reduce) { .meteor { display: none; } }

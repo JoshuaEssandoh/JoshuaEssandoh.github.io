@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Code } from "lucide-react"
+import { ExternalLink, Github } from "lucide-react"
 
 export function ProjectCard({ project }) {
   return (
@@ -7,9 +7,9 @@ export function ProjectCard({ project }) {
       border border-border card-hover flex flex-col text-left"
     >
 
-      <div className="aspect-video overflow-hidden bg-primary/10">
+      {project.image && <div className="aspect-video overflow-hidden bg-primary/10">
 
-  {project.image ? (
+
     <img
       src={project.image}
       alt={`${project.title} preview`}
@@ -18,16 +18,7 @@ export function ProjectCard({ project }) {
       transition-transform duration-500
       group-hover:scale-110"
     />
-  ) : (
-    <div className="w-full h-full flex items-center justify-center">
-      <Code
-        size={48}
-        className="text-primary/50"
-      />
-    </div>
-  )}
-
-</div>
+  </div>}
 
 <div className="p-6 flex flex-col flex-1">
 
@@ -51,10 +42,10 @@ export function ProjectCard({ project }) {
     {project.title}
   </h3>
 
-  <p className="text-foreground/70 leading-relaxed mb-6">
+  <p className="text-foreground/70 leading-relaxed">
     {project.description}
   </p>
-  <div className="flex items-center gap-5 mt-auto">
+  <div className="flex items-center gap-5 mt-auto empty:hidden pt-6">
 
   {project.demoUrl && (
     <a

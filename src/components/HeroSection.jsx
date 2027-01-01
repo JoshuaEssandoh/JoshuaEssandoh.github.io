@@ -10,7 +10,7 @@ export function HeroSection() {
       <div className="container max-w-4xl mx-auto text-center">
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight">
           <span className="motion-safe:animate-fade-in">
-            Hi, I'm{" "}
+            I'm{" "}
           </span>
 
           <span className="text-primary motion-safe:animate-fade-in-delay-1 text-glow">
@@ -24,8 +24,7 @@ export function HeroSection() {
             max-w-2xl mx-auto leading-relaxed
             motion-safe:animate-fade-in-delay-3"
         >
-          I build modern, responsive web experiences using JavaScript, React,
-          and Tailwind CSS.
+          I can do all things through Christ who gives me strength. — Philippians 4:13
         </p>
 
         <div
@@ -59,7 +58,7 @@ export function HeroSection() {
 
         <ArrowDown
           size={20}
-          className="text-primary motion-safe:animate-float"
+          className="text-primary motion-safe:animate-bounce"
         />
       </a>
     </section>

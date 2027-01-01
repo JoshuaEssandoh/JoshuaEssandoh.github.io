@@ -56,6 +56,22 @@ export function Navbar() {
       window.removeEventListener("keydown", handleEscape);
     };
   }, [isMenuOpen]);
+
+  useEffect(() => {
+  const desktop = window.matchMedia("(min-width: 1024px)");
+
+  const handleResize = () => {
+    if (desktop.matches) {
+      setIsMenuOpen(false);
+    }
+  };
+
+  desktop.addEventListener("change", handleResize);
+
+  return () => {
+    desktop.removeEventListener("change", handleResize);
+  };
+}, []);
   return (
     <nav
       className={cn(
