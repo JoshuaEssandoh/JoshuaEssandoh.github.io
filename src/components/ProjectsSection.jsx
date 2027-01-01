@@ -4,6 +4,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 const projects = [
   {
     "id": 1,
+    "githubUrl": "https://github.com/JoshuaEssandoh/VTHacks13",
     "title": "Voice-Powered Reading Assistant",
     "description": "Won first place at VTHacks 13 in 2025. Our team combined live camera capture, text recognition and spoken interaction so visually impaired readers could read and summarize books hands-free.",
     "tags": [
@@ -24,6 +25,20 @@ const projects = [
   },
   {
     "id": 3,
+    "githubLinks": [
+      {
+        "label": "App",
+        "url": "https://github.com/JoshuaEssandoh/theoysterreu"
+      },
+      {
+        "label": "Frontend",
+        "url": "https://github.com/JoshuaEssandoh/react-oysterreu"
+      },
+      {
+        "label": "API",
+        "url": "https://github.com/JoshuaEssandoh/oysterreu-api"
+      }
+    ],
     "title": "Visual Identification of Oysters Using Machine Learning",
     "description": "Co-authored and presented our research at IEEE Big Data 2024. Our model detected oysters and their orientation in underwater imagery at 40 frames per second.",
     "tags": [
@@ -71,6 +86,7 @@ const projects = [
   },
   {
     "id": 8,
+    "githubUrl": "https://github.com/JoshuaEssandoh/CS2114_project1",
     "title": "Super Sports Prediction",
     "description": "Co-developed a simulator that weighs team ratings, win percentages and recent streaks. It displays the projected winner alongside the statistics behind the pick.",
     "tags": [
@@ -81,6 +97,7 @@ const projects = [
   },
   {
     "id": 9,
+    "githubUrl": "https://github.com/JoshuaEssandoh/CS2114_project2",
     "title": "SoundStack",
     "description": "Built playlist and song operations with a team using generic data structures. Tested invalid operations and exception handling with JUnit.",
     "tags": [
@@ -109,6 +126,7 @@ const projects = [
   },
   {
     "id": 12,
+    "githubUrl": "https://github.com/JoshuaEssandoh/Vinyasa",
     "title": "Women’s Empowerment Yoga App",
     "description": "Designed an accessible interface in Figma and built responsive React components to guide users through structured yoga flows at a 2024 hackathon.",
     "tags": [
@@ -175,6 +193,7 @@ const projects = [
   },
   {
     "id": 17,
+    "githubUrl": "https://github.com/JoshuaEssandoh/Projects/blob/main/bank-account.zip",
     "title": "ATM Simulator",
     "description": "Implemented checking and savings accounts with account-number and password prompts. Practiced object lifecycles, constructors and pointers.",
     "tags": [

@@ -45,7 +45,7 @@ export function ProjectCard({ project }) {
   <p className="text-foreground/70 leading-relaxed">
     {project.description}
   </p>
-  <div className="flex items-center gap-5 mt-auto empty:hidden pt-6">
+  <div className="flex flex-wrap items-center gap-5 mt-auto empty:hidden pt-6">
 
   {project.demoUrl && (
     <a
@@ -60,18 +60,19 @@ export function ProjectCard({ project }) {
     </a>
   )}
 
-  {project.githubUrl && (
+  {(project.githubLinks ?? (project.githubUrl ? [{ label: "GitHub", url: project.githubUrl }] : [])).map(({ label, url }) => (
     <a
-      href={project.githubUrl}
+      key={url}
+      href={url}
+      aria-label={project.title + " on GitHub (" + label + ")"}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center gap-2 text-sm
-      text-foreground/75 hover:text-primary transition-colors"
+      className="flex items-center gap-2 text-sm text-foreground/75 hover:text-primary transition-colors"
     >
-      <Github size={18} />
-      GitHub
+      <Github size={18} aria-hidden="true" />
+      {label}
     </a>
-  )}
+  ))}
 
 </div>
 
